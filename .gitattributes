@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.onnx binary
+*.png binary
+firmware/measurements/*.csv -text whitespace=cr-at-eol
